@@ -1,0 +1,27 @@
+berita-kita/
+├── index.php                 # Halaman utama (beranda)
+├── berita.php                # Halaman daftar berita
+├── tentang.php               # Halaman tentang
+├── kontak.php                # Halaman kontak
+├── berita-detail.php         # Halaman detail berita
+├── assets/
+│   ├── css/
+│   │   └── style.css         # CSS utama front-end
+│   └── img/
+│       └── berita/           # Folder gambar berita
+├── partials/
+│   ├── header.php            # Header + navbar
+│   ├── footer.php            # Footer
+│   ├── sidebar-kategori.php  # Sidebar kategori
+│   └── sidebar-terbaru.php   # Sidebar berita terbaru
+├── admin/
+│   ├── index.php             # Dashboard admin
+│   ├── berita.php            # Kelola berita
+│   ├── berita-add.php        # Tambah berita
+│   ├── berita-edit.php       # Edit berita
+│   ├── berita-delete.php     # Hapus berita
+│   ├── login.php             # Login admin
+│   ├── config.php            # Koneksi database
+│   └── assets/css/admin.css  # CSS admin panel
+└── database/
+    └── berita.sql            # Struktur tabel berita
